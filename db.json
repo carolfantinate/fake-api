@@ -1,0 +1,28 @@
+{
+    "cursos": [
+        {
+            "id": 1,
+            "nome": "Mtec-PI | Desenvolvimento de Sistemas",
+            "disciplinas": ["WEB III", "PAM II", "BD"],
+            "carga-horaria": 1200
+        },
+        {
+            "id": 2,
+            "nome": "Mtec-N | Informática",
+            "disciplinas": ["REDES DE COMUNICAÇÃO DE DADOS II", "COMPUTAÇÃO EM NUVEM E MÍDIAS SOCIAIS"],
+            "carga-horaria": 1200
+        },
+        {
+            "id": 3,
+            "nome": "Mtec-N | Informática para Internet",
+            "disciplinas": ["Arte Digital", "FI", "Sistemas Web"],
+            "carga-horaria": 1200
+        },
+        {
+            "id": 4,
+            "nome": "Técnico em Informática",
+            "disciplinas": ["Segurança Digital", "Internet das Coisas", "Gestão de Sistemas Operacionais"],
+            "carga-horaria": 500
+        }
+    ]
+}
